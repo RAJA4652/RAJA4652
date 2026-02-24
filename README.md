@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi 👋 I'm Raja Babu
 
-<!--
-**RAJA4652/RAJA4652** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Flutter Developer  
+📱 Building Android, iOS & Web Applications  
+🎯 Seeking Internship Opportunities  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- Flutter
+- Dart
+- Firebase
+- Python (Basics)
+- Web Development
+
+---
+
+## 🔥 Projects
+- StudyBot – Student skill learning platform
+- Verifact – Verification-based application (Under Development)
+
+---
+
+## 🌐 Connect With Me
+- Portfolio: https://raja4652.github.io/portfolio/
+- LinkedIn: https://www.linkedin.com/in/raja-babu-kumar-a49858373
+- GitHub: https://github.com/RAJA4652
